@@ -291,7 +291,7 @@ type OrdersQuery struct {
 	Status []OrderStatus `url:"status[],omitempty"`
 	// The full TW Future Symbol /ESZ9 or
 	// /NGZ19 if two year digit are appropriate
-	FuturesSymbol string `url:"futures-symbol"`
+	FuturesSymbol string `url:"futures-symbol,omitempty"`
 	// Underlying instrument type i.e. InstrumentType
 	UnderlyingInstrumentType InstrumentType `url:"underlying-instrument-type,omitempty"`
 	// The order to sort results in. Defaults to Desc, Accepts Desc or Asc.
