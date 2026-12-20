@@ -102,7 +102,7 @@ type TransactionsQuery struct {
 	PartitionKey string `url:"partition-key,omitempty"`
 	// The full TW Future Symbol /ESZ9 or
 	// /NGZ19 if two year digit are appropriate
-	FuturesSymbol string `url:"futures-symbol"`
+	FuturesSymbol string `url:"futures-symbol,omitempty"`
 	// DateTime start range for filtering transactions in full date-time
 	StartAt time.Time `layout:"2006-01-02T15:04:05Z" url:"start-at,omitempty"`
 	// DateTime end range for filtering transactions in full date-time
